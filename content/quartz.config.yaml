@@ -6,7 +6,7 @@ configuration:
   locale: fr-FR
   # À remplacer par l'adresse réelle du site, sans https:// ni / final
   # (ex. ton-pseudo.github.io/imagerium, ou ton propre domaine).
-  baseUrl: ton-pseudo.github.io/imagerium
+  baseUrl: antonin-radio.github.io/imagerium
   analytics: null
   slugs:
     stripDiacritics: true # « Ostéo/Hernie discale » → /osteo/hernie-discale
