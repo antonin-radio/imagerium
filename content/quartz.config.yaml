@@ -1,0 +1,27 @@
+# Configuration du site — part des réglages par défaut de Quartz 5
+# et ne note que ce qui change. Doc : https://quartz.jzhao.xyz/configuration
+extends: default
+configuration:
+  pageTitle: Imagerium
+  locale: fr-FR
+  # À remplacer par l'adresse réelle du site, sans https:// ni / final
+  # (ex. ton-pseudo.github.io/imagerium, ou ton propre domaine).
+  baseUrl: ton-pseudo.github.io/imagerium
+  analytics: null
+  slugs:
+    stripDiacritics: true # « Ostéo/Hernie discale » → /osteo/hernie-discale
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+plugins:
+  - source: "@quartz-community/explorer"
+    options:
+      title: Explorateur
+      folderClickBehavior: collapse
+      folderDefaultState: collapsed
+  - source: "@quartz-community/graph"
+    enabled: false
+  # Fichier CNAME : à réactiver seulement avec un nom de domaine à toi.
+  - source: "@quartz-community/cname"
+    enabled: false
